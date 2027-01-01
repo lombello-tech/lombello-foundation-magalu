@@ -1,0 +1,27 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+crash*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Modules follow the lock file of examples/single-server.
+modules/**/.terraform.lock.hcl
+
+# Tools and caches
+.tools/
+__pycache__/
+
+# Secrets
+.env*
+!.env.example
+*.pem
+*.key
+*credentials*.json
